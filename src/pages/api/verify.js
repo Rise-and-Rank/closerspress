@@ -19,7 +19,7 @@ export const POST = async ({ request, locals }) => {
 
     // Send the email
     await resend.emails.send({
-      from: 'ClosersPress <carlos@radicalstandard.com>', 
+      from: 'ClosersPress <notifications@alerts.riseandrank.com>', 
       to: toEmail,
       subject: `Someone visited ${slug} on ClosersPress.com`,
       html: `<p>Someone visited ${slug} on ClosersPress.com</p>`
